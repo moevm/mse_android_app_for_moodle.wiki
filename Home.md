@@ -1,5 +1,5 @@
 ## Общая информация
-- [Контакты участников](https://github.com/moevm/mse_android_app_for_moodle/wiki/Contacts)
+- [Контакты участников](https://github.com/moevm/mse_android_app_for_moodle/wiki/%D0%9A%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D1%8B)
 - [Описание итераций](https://github.com/moevm/mse_android_app_for_moodle/wiki/%D0%98%D1%82%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8)
     - [Итерация 1](https://github.com/moevm/mse_android_app_for_moodle/wiki/Итерации#Итерация-1)
     - [Итерация 2](https://github.com/moevm/mse_android_app_for_moodle/wiki/Итерации#Итерация-2)
