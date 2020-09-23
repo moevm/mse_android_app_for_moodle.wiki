@@ -1,4 +1,4 @@
-# Общая информация
+## Общая информация
 - [Контакты участников](https://github.com/moevm/mse_android_app_for_moodle/wiki/Contacts)
 - [Описание итераций](https://github.com/moevm/mse_android_app_for_moodle/wiki/%D0%98%D1%82%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8)
     - [Итерация 1](https://github.com/moevm/mse_android_app_for_moodle/wiki/Итерации#Итерация-1)
@@ -6,13 +6,13 @@
     - [Итерация 3](https://github.com/moevm/mse_android_app_for_moodle/wiki/Итерации#Итерация-3)
     - [Итерация 4](https://github.com/moevm/mse_android_app_for_moodle/wiki/Итерации#Итерация-4)
 
-# Презентации итераций
+## Презентации итераций
 - TODO Итерация 2
 - TODO Итерация 3
 - TODO Итерация 4
 
-# Макет приложение 
+## Макет приложение 
 - TODO ссылка, скринкаст ???
 
-# Разработка
+## Разработка
 - [Зависимости и используемые технологии](https://github.com/moevm/mse_android_app_for_moodle/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA)
