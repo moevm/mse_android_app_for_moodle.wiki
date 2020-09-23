@@ -1,5 +1,3 @@
-# Разделы
-
 # Общая информация
 - [Контакты участников](https://github.com/moevm/mse_android_app_for_moodle/wiki/Contacts)
 - [Описание итераций](https://github.com/moevm/mse_android_app_for_moodle/wiki/%D0%98%D1%82%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8)
