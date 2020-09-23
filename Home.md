@@ -15,5 +15,5 @@
 - TODO ссылка, скринкаст ???
 
 ## Разработка
-- [Moodle-API](https://github.com/moevm/mse_android_app_for_moodle/wiki/Moodle-API)
+- [Moodle API](https://github.com/moevm/mse_android_app_for_moodle/wiki/Moodle-API)
 - [Зависимости и используемые технологии](https://github.com/moevm/mse_android_app_for_moodle/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA)
