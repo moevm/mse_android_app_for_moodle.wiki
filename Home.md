@@ -12,7 +12,7 @@
 - TODO Итерация 4
 
 ## Макет приложение 
-- TODO ссылка, скринкаст ???
+- [Figma](https://www.figma.com/proto/qUMrZOov0RMiy5dqPyHuO1/MAAFM?node-id=99%3A119&scaling=scale-down)
 
 ## Разработка
 - [Moodle API](https://github.com/moevm/mse_android_app_for_moodle/wiki/Moodle-API)
