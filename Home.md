@@ -6,10 +6,11 @@
     - [Итерация 3](https://github.com/moevm/mse_android_app_for_moodle/wiki/Итерации#Итерация-3)
     - [Итерация 4](https://github.com/moevm/mse_android_app_for_moodle/wiki/Итерации#Итерация-4)
 
-## Презентации итераций
-- TODO Итерация 2
-- TODO Итерация 3
-- TODO Итерация 4
+## Результаты итераций
+- TODO Скринкаст собирающегося макета
+- TODO Презентация для Итерации 2
+- TODO Презентация для Итерации 2
+- TODO Презентация для Итерации 2
 
 ## Макет приложение 
 - [Figma](https://www.figma.com/proto/qUMrZOov0RMiy5dqPyHuO1/MAAFM?node-id=99%3A119&scaling=scale-down)
