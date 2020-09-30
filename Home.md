@@ -12,7 +12,7 @@
 - TODO Презентация для Итерации 2
 - TODO Презентация для Итерации 2
 
-## Макет приложение 
+## Макет приложения
 - [Figma](https://www.figma.com/proto/qUMrZOov0RMiy5dqPyHuO1/MAAFM?node-id=99%3A119&scaling=scale-down)
 
 ## Разработка
