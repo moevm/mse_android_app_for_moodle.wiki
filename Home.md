@@ -7,7 +7,7 @@
     - [Итерация 4](https://github.com/moevm/mse_android_app_for_moodle/wiki/Итерации#Итерация-4)
 
 ## Результаты итераций
-- TODO Скринкаст собирающегося макета
+- [Скринкаст собирающегося макета](https://www.youtube.com/playlist?list=PLTWigsaLNo2POi_fc9BMuYPkCwbRi5Yjs)
 - TODO Презентация для Итерации 2
 - TODO Презентация для Итерации 2
 - TODO Презентация для Итерации 2
