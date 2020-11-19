@@ -1,23 +1,5 @@
 # Moodle API
 
-## Общая информация
+[Статья](https://docs.moodle.org/dev/Creating_a_web_service_client) по созданию клиента с использованием Moodle API.
 
-- [Core APIs](https://docs.moodle.org/dev/Core_APIs)
-
-- [Web service API functions](https://docs.moodle.org/dev/Web_service_API_functions)
-
-- [Forum](https://moodle.org/mod/forum/view.php?id=6971)
-
-- [Статья](https://docs.moodle.org/dev/Creating_a_web_service_client#Simple_REST_request_example) по созданию клиента
-
-## Login
-
-## Media
-
-### Video
-
-### Image
-
-### 
-
-## Math
+Для тех, кто не может развернуть докер у себя локально, [ссылка](https://drive.google.com/file/d/15vcCFKbSgUjY-LmAqMu70ik4ev0QBGTK/view?usp=sharing) на API Moodle.
