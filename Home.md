@@ -9,7 +9,7 @@
 ## Результаты итераций
 - [Скринкасты приложения](https://www.youtube.com/playlist?list=PLTWigsaLNo2POi_fc9BMuYPkCwbRi5Yjs)
 - [Презентация для Итерации 2](https://docs.google.com/presentation/d/1TsXkcRPQ5JaRkC04dWB8XogZczlF5cIbDAa7j9SE_Gg/edit?usp=sharing)
-- TODO Презентация для Итерации 3
+- [Презентация для Итерации 3](https://docs.google.com/presentation/d/1OhJPjViqok8UBI1dfm2kz3dJE2_6Yr3U5Tru9Ziu0fQ/edit?usp=sharing)
 - TODO Презентация для Итерации 4
 
 ## Макет приложения
