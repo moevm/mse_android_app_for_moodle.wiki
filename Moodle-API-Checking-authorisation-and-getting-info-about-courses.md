@@ -308,4 +308,3 @@ curl "http://localhost:1010/webservice/rest/server.php?wstoken=7572dc8a98bcc53ce
 }
 ```
 **Для приведенных выше запросов никаких особых прав не нужно**
-# work in progress
