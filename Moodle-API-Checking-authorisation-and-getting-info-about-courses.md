@@ -94,4 +94,218 @@ curl "http://localhost:1010/webservice/rest/server.php?wstoken=7572dc8a98bcc53ce
 
 Далее, используя id курса мы можем получить информацию о данном курсе
 
+Для просмотра списка всех курсов используем функцию core_course_get_courses_by_field без параметров
+```
+curl "http://localhost:1010/webservice/rest/server.php?wstoken=7572dc8a98bcc53ce5661e13dcc17def&wsfunction=core_course_get_courses_by_field&moodlewsrestformat=json"
+```
+В ответ получим список всех курсов
+
+```
+{
+    "courses": [
+        {
+            "id": 1,
+            "fullname": "MOEVM Test",
+            "displayname": "MOEVM Test",
+            "shortname": "moevmtest",
+            "categoryid": 0,
+            "categoryname": "",
+            "sortorder": 1,
+            "summary": "",
+            "summaryformat": 1,
+            "summaryfiles": [],
+            "overviewfiles": [],
+            "contacts": [],
+            "enrollmentmethods": [],
+            "format": "site",
+            "showgrades": 1,
+            "newsitems": 3,
+            "startdate": 0,
+            "enddate": 0,
+            "maxbytes": 0,
+            "showreports": 0,
+            "visible": 1,
+            "groupmode": 0,
+            "groupmodeforce": 0,
+            "defaultgroupingid": 0,
+            "enablecompletion": 0,
+            "completionnotify": 0,
+            "lang": "",
+            "theme": "",
+            "marker": 0,
+            "filters": [
+                {
+                    "filter": "displayh5p",
+                    "localstate": 0,
+                    "inheritedstate": 1
+                },
+                {
+                    "filter": "mathjaxloader",
+                    "localstate": 0,
+                    "inheritedstate": 1
+                },
+                {
+                    "filter": "activitynames",
+                    "localstate": 0,
+                    "inheritedstate": 1
+                },
+                {
+                    "filter": "mediaplugin",
+                    "localstate": 0,
+                    "inheritedstate": 1
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "fullname": "TEST",
+            "displayname": "TEST",
+            "shortname": "test",
+            "categoryid": 1,
+            "categoryname": "Разное",
+            "sortorder": 10002,
+            "summary": "",
+            "summaryformat": 1,
+            "summaryfiles": [],
+            "overviewfiles": [
+                {
+                    "filename": "post_2.png",
+                    "filepath": "/",
+                    "filesize": 230696,
+                    "fileurl": "http://localhost:1010/webservice/pluginfile.php/26/course/overviewfiles/post_2.png",
+                    "timemodified": 1606328033,
+                    "mimetype": "image/png"
+                }
+            ],
+            "contacts": [],
+            "enrollmentmethods": [
+                "manual"
+            ],
+            "format": "topics",
+            "showgrades": 1,
+            "newsitems": 5,
+            "startdate": 1606348800,
+            "enddate": 1637884800,
+            "maxbytes": 0,
+            "showreports": 0,
+            "visible": 1,
+            "groupmode": 0,
+            "groupmodeforce": 0,
+            "defaultgroupingid": 0,
+            "enablecompletion": 1,
+            "completionnotify": 0,
+            "lang": "",
+            "theme": "",
+            "marker": 0,
+            "filters": [
+                {
+                    "filter": "displayh5p",
+                    "localstate": 0,
+                    "inheritedstate": 1
+                },
+                {
+                    "filter": "mathjaxloader",
+                    "localstate": 0,
+                    "inheritedstate": 1
+                },
+                {
+                    "filter": "activitynames",
+                    "localstate": 0,
+                    "inheritedstate": 1
+                },
+                {
+                    "filter": "mediaplugin",
+                    "localstate": 0,
+                    "inheritedstate": 1
+                }
+            ],
+            "courseformatoptions": [
+                {
+                    "name": "hiddensections",
+                    "value": 0
+                },
+                {
+                    "name": "coursedisplay",
+                    "value": 0
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "fullname": "Programmig",
+            "displayname": "Programmig",
+            "shortname": "cpp",
+            "categoryid": 1,
+            "categoryname": "Разное",
+            "sortorder": 10001,
+            "summary": "",
+            "summaryformat": 1,
+            "summaryfiles": [],
+            "overviewfiles": [
+                {
+                    "filename": "1200px-ISO_C++_Logo.svg.png",
+                    "filepath": "/",
+                    "filesize": 70275,
+                    "fileurl": "http://localhost:1010/webservice/pluginfile.php/37/course/overviewfiles/1200px-ISO_C%2B%2B_Logo.svg.png",
+                    "timemodified": 1606759834,
+                    "mimetype": "image/png"
+                }
+            ],
+            "contacts": [],
+            "enrollmentmethods": [
+                "manual"
+            ],
+            "format": "topics",
+            "showgrades": 1,
+            "newsitems": 5,
+            "startdate": 1606780800,
+            "enddate": 1638316800,
+            "maxbytes": 0,
+            "showreports": 0,
+            "visible": 1,
+            "groupmode": 0,
+            "groupmodeforce": 0,
+            "defaultgroupingid": 0,
+            "enablecompletion": 1,
+            "completionnotify": 0,
+            "lang": "",
+            "theme": "",
+            "marker": 0,
+            "filters": [
+                {
+                    "filter": "displayh5p",
+                    "localstate": 0,
+                    "inheritedstate": 1
+                },
+                {
+                    "filter": "mathjaxloader",
+                    "localstate": 0,
+                    "inheritedstate": 1
+                },
+                {
+                    "filter": "activitynames",
+                    "localstate": 0,
+                    "inheritedstate": 1
+                },
+                {
+                    "filter": "mediaplugin",
+                    "localstate": 0,
+                    "inheritedstate": 1
+                }
+            ],
+            "courseformatoptions": [
+                {
+                    "name": "hiddensections",
+                    "value": 0
+                },
+                {
+                    "name": "coursedisplay",
+                    "value": 0
+                }
+            ]
+        }
+    ],
+    "warnings": []
+}
+```
 # work in progress
