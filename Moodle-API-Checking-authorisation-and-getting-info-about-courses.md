@@ -65,7 +65,7 @@ curl "http://localhost:1010/login/token.php?service=moodle_mobile_app&useremail=
 curl "http://localhost:1010/webservice/rest/server.php?wstoken=7572dc8a98bcc53ce5661e13dcc17def&wsfunction=mod_assign_get_assignments&moodlewsrestformat=json"
 ```
 * wstoken - токен пользователя
-* wsfunction=mod_assign_get_assignments, подробнее [тут](https://drive.google.com/file/d/15vcCFKbSgUjY-LmAqMu70ik4ev0QBGTK/view?usp=sharing)
+* `wsfunction=mod_assign_get_assignments`, подробнее [тут](https://drive.google.com/file/d/15vcCFKbSgUjY-LmAqMu70ik4ev0QBGTK/view?usp=sharing)
 * moodlewsrestformat=json - указываем, что хотим получить ответ в формате json
 
 В ответ получим:
@@ -93,7 +93,7 @@ curl "http://localhost:1010/webservice/rest/server.php?wstoken=7572dc8a98bcc53ce
 
 Далее, используя id курса мы можем получить информацию о данном курсе
 # Получение списка всех курсов.
-Для просмотра списка всех курсов используем функцию core_course_get_courses_by_field без параметров
+Для просмотра списка всех курсов используем функцию `core_course_get_courses_by_field` без параметров
 ```
 curl "http://localhost:1010/webservice/rest/server.php?wstoken=7572dc8a98bcc53ce5661e13dcc17def&wsfunction=core_course_get_courses_by_field&moodlewsrestformat=json"
 ```
