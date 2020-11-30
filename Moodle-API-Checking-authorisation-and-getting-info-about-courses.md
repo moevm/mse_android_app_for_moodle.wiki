@@ -28,7 +28,7 @@ curl "http://localhost:1010/login/token.php?service=moodle_mobile_app&username=t
 ```
 {"error":"\u041d\u0435\u0432\u0435\u0440\u043d\u044b\u0439 \u043b\u043e\u0433\u0438\u043d \u0438\u043b\u0438 \u043f\u0430\u0440\u043e\u043b\u044c, \u043f\u043e\u043f\u0440\u043e\u0431\u0443\u0439\u0442\u0435 \u0437\u0430\u043d\u043e\u0432\u043e.","errorcode":"invalidlogin","stacktrace":null,"debuginfo":null,"reproductionlink":null}
 ```
-Или если преобразовать к "приятному" виду:
+Форматированный вид:
 ```
 {
     "error": "Неверный логин или пароль, попробуйте заново.",
