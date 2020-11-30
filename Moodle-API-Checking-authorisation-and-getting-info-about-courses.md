@@ -56,7 +56,7 @@ curl "http://localhost:1010/login/token.php?service=moodle_mobile_app&useremail=
 }
 ```
 
-# Получение курсов, на которые записан пользователь.
+# Получение списка курсов, на которые записан пользователь.
 Как говорилось ранее, токен, полученный при проверке авторизации можно использовать в будущем. 
 Для того, чтобы получить список курсов, на которые записан пользователь можно использовать следующий запрос
 
@@ -92,7 +92,7 @@ curl "http://localhost:1010/webservice/rest/server.php?wstoken=7572dc8a98bcc53ce
 ```
 
 Далее, используя id курса мы можем получить информацию о данном курсе
-
+# Получение списка всех курсов.
 Для просмотра списка всех курсов используем функцию core_course_get_courses_by_field без параметров
 ```
 curl "http://localhost:1010/webservice/rest/server.php?wstoken=7572dc8a98bcc53ce5661e13dcc17def&wsfunction=core_course_get_courses_by_field&moodlewsrestformat=json"
