@@ -90,7 +90,6 @@ curl "http://localhost:1010/webservice/rest/server.php?wstoken=7572dc8a98bcc53ce
     "warnings": []
 }
 ```
-**Для приведенных выше запросов никаких особых прав не нужно**
 
 Далее, используя id курса мы можем получить информацию о данном курсе
 
@@ -308,4 +307,5 @@ curl "http://localhost:1010/webservice/rest/server.php?wstoken=7572dc8a98bcc53ce
     "warnings": []
 }
 ```
+**Для приведенных выше запросов никаких особых прав не нужно**
 # work in progress
