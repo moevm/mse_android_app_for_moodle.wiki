@@ -15,7 +15,10 @@
 ## Макет приложения
 - [Figma](https://www.figma.com/proto/qUMrZOov0RMiy5dqPyHuO1/MAAFM?node-id=99%3A119&scaling=scale-down)
 
-## Разработка
+## Документация
+### Разработка
 - [Moodle API](https://github.com/moevm/mse_android_app_for_moodle/wiki/Moodle-API)
 - [Moodle API authorisation](https://github.com/moevm/mse_android_app_for_moodle/wiki/Moodle-API-Checking-authorisation-and-getting-info-about-courses)
 - [Зависимости и используемые технологии](https://github.com/moevm/mse_android_app_for_moodle/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA)
+### Взаимодействие с приложением
+- [Как работать с приложением?](https://github.com/moevm/mse_android_app_for_moodle/wiki/%D0%9A%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%82%D1%8C-%D1%81-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC%3F)
