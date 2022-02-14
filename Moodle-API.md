@@ -4,6 +4,8 @@
 
 Для тех, кто не может развернуть докер у себя локально, [ссылка](https://drive.google.com/file/d/15vcCFKbSgUjY-LmAqMu70ik4ev0QBGTK/view?usp=sharing) на API Moodle.
 
+Ссылка на статью с полным описанием работы с Moodle API в приложении: [ссылка](https://docs.google.com/document/d/1zAChMeqwGcSrxGs3Ww4XUmxCFJ4sD_CGt2E3O4Nt85g/edit)
+
 ## Пример работы с API
 
 Запрос:
